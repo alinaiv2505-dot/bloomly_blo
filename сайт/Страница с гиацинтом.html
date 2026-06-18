@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница с букетом</title>
+    <link rel="stylesheet" href="./style гиацинт.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Bloomly</div>
+            
+            <button class="burger" id="burgerMenu" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="./index.html">Главная</a></li>
+                <li><a href="./Каталог.html">Каталог</a></li>
+                <li><a href="./Контакты.html">Контакты</a></li>
+                <li>
+                    <button class="cart-trigger" id="openCartBtn" aria-label="Открыть корзину">
+                        Корзина <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Гиацинт</h1>
+        
+       <div class="product-block">
+    <div class="product-image">
+        <img src="./img/Гиацинт.png" alt="Обложка" style="width: 100%; height: auto; display: block;">
+    </div>
+    
+    <div class="product-details">
+        <h2>Гиацинт</h2>
+        <div class="product-author">Голландия</div>
+        <div class="product-price">3 315 ₽</div>
+        <p class="product-short-desc">
+            Гиацинт — это изящный и ароматный цветок, который станет украшением любого интерьера или сада. Его нежные соцветия, как на изображении, имеют светло-розовый оттенок и напоминают миниатюрные колокольчики. Листья растения плотные, темно-зеленые, мечевидной формы, что придает ему особую декоративность.
+        <div class="product-actions">
+            <button class="btn btn-cart" id="addToCart" data-id="1" data-title="Гиацинт" data-price="3315">
+                Добавить в корзину
+            </button>
+            
+            
+        </div>
+    </div>
+</div>
+
+        <div class="tabs-section">
+            <div class="tab-nav">
+                <button class="tab-btn active" data-tab="desc">Описание</button>
+                <button class="tab-btn" data-tab="specs">Характеристики</button>
+                <button class="tab-btn" data-tab="reviews">Отзывы</button>
+            </div>
+
+            <div id="desc" class="tab-panel active">
+                <h3 style="margin-bottom: 1rem; color: #2C1810;">О букете</h3>
+                <p style="margin-bottom: 1rem;">
+                Уход:
+                    <br>
+                Выбор места: Южный/юго-восточный подоконник, избегая прямых солнечных лучей. При северных окнах – центр комнаты.
+                   <br>
+                Полив: Умеренно влажная почва. Поливать по краю горшка, избегая попадания на луковицу и розетку. Рекомендуется нижний полив (15-20 мин в поддоне с водой).
+                   <br>
+                Подкормка: Раз в 2 недели слабым раствором удобрения для луковичных/цветущих во время роста листьев и цветения. Прекратить после цветения.
+                    <br>
+                Форма цветоноса: При наклоне подвязать к опоре или ежедневно поворачивать горшок на 180°.
+                   <br>
+                Период покоя: Необходим для повторного цветения, иначе луковица истощится.
+                  <br>
+                Осторожно: Все части гиацинта ядовиты. Беречь от детей и животных.
+                  <br>
+            </div>
+
+            <div id="specs" class="tab-panel">
+                <table class="specs-table">
+                    <tr><th>Сорт</th><td>«Ибис»</td></tr>
+                    <tr><th>Производство</th><td>Голландия</td></tr>
+                    <tr><th>Цветовая гамма</th><td>Цветки крупные, диаметром 3–3,5 см, сиренево-розовые с белой окантовкой.</td></tr>
+                    <tr><th>Символика</th><td>Выражает романтику, юность и нежность,роскошь, величие, мудрость.</td></tr> 
+                </table>
+            </div>
+
+            <div id="reviews" class="tab-panel">
+                <div class="review-card">
+                    <div class="review-header"><span class="review-author">Виктория Г.</span><span class="review-date">10.04.2026</span></div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">Отличный букет! Очень красивые и свежие цветы, спасибо.</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header"><span class="review-author">Никита Д.</span><span class="review-date">02.04.2026</span></div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">Очень нежное оформление.</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="review-author">Ольга С.</span>
+                        <span class="review-date">8 марта 2026</span>
+                    </div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">Большое спасибо за прекрасные цветы! Заказала на 8 марта, цветочки пришли свежие-свежие.  Это восторг! </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-overlay" id="cartOverlay"></div>
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2>Корзина</h2>
+                <button class="cart-close" id="closeCartBtn">✕</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="cart-empty">Корзина пуста</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">Итого: <span id="cartTotal">0</span> ₽</div>
+                <button class="checkout-btn" id="checkoutBtn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Bloomly. Все права защищены.</p>
+    </footer>
+
+    <script src="./Java гиацинт.js"></script>
+</body>
+</html>

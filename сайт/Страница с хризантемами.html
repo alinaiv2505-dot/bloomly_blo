@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница с букетом</title>
+    <link rel="stylesheet" href="./style хризантема.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Bloomly</div>
+            
+            <button class="burger" id="burgerMenu" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="./index.html">Главная</a></li>
+                <li><a href="./Каталог.html">Каталог</a></li>
+                <li><a href="./Контакты.html">Контакты</a></li>
+                <li>
+                    <button class="cart-trigger" id="openCartBtn" aria-label="Открыть корзину">
+                        Корзина <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Хризантемы с гипсофилами</h1>
+        
+       <div class="product-block">
+    <div class="product-image">
+        <img src="./img/хризантемы и гипсофилы.png" alt="Обложка" style="width: 100%; height: auto; display: block;">
+    </div>
+    
+    <div class="product-details">
+        <h2>Хризантемы с гипсофилами</h2>
+        <div class="product-author">Россия</div>
+        <div class="product-price">1 800 ₽</div>
+        <p class="product-short-desc">
+           Этот изысканный букет состоит из белоснежных кустовых хризантем, которые символизируют чистоту и гармонию, и нежной голубой гипсофилы, добавляющей легкости и элегантности. Композиция выглядит воздушной и свежей, создавая ощущение невесомости.
+        <div class="product-actions">
+            <button class="btn btn-cart" id="addToCart" data-id="1" data-title="Хризантемы с гипсофилами" data-price="1800">
+                Добавить в корзину
+            </button>
+            
+            
+        </div>
+    </div>
+</div>
+
+        <div class="tabs-section">
+            <div class="tab-nav">
+                <button class="tab-btn active" data-tab="desc">Описание</button>
+                <button class="tab-btn" data-tab="specs">Характеристики</button>
+                <button class="tab-btn" data-tab="reviews">Отзывы</button>
+            </div>
+
+            <div id="desc" class="tab-panel active">
+                <h3 style="margin-bottom: 1rem; color: #2C1810;">О букете</h3>
+                <p style="margin-bottom: 1rem;">
+                  Уход за срезанными хризантемами:
+                    <br>
+                 Подготовка: Обрежьте стебли под углом 45°, удалите листья ниже уровня воды.
+                   <br>
+                 Вода: Используйте прохладную или слегка теплую отстоянную/фильтрованную воду.
+                   <br>
+                Место: Выберите прохладное место без прямых солнечных лучей, отопительных приборов и фруктов.
+                    <br>
+               Ежедневно: Меняйте воду, промывайте вазу.
+                   <br>
+                Каждые 2-3 дня: Обновляйте срезы стеблей.
+                  <br>
+                Удаляйте: Завядшие цветки и лепестки.
+                  <br>
+                Уровень воды: Стебли должны быть погружены на 10–15 см. Ежедневно доливайте воду.
+                  <br>
+            </div>
+
+            <div id="specs" class="tab-panel">
+                <table class="specs-table">
+                    <tr><th>Тип композиции</th><td>Букет</td></tr>
+                    <tr><th>Сорт хризантем</th><td>«Белоснежка»</td></tr>
+                    <tr><th>Производство</th><td>Россия</td></tr>
+                    <tr><th>Цветовая гамма</th><td>Даёт крупные (от 15 до 19 см в диаметре) полумахровые цветки с жёлтым центром. По окраске напоминает ромашку — светлые лепестки и более тёмная сердцевина.</td></tr>
+                    <tr><th>Символика</th><td>Белые хризантемы — символ удачи, счастья, чистоты, благородства и стойкости. Голубая гипсофила означает доверие, мудрость и преданность.</td></tr>
+                    <tr><th>Оформление</th><td>Букет упакован в синюю упаковочную бумагу. Она аккуратно обернута вокруг цветов, создавая элегантный и гармоничный вид.</td></tr>   
+                </table>
+            </div>
+
+            <div id="reviews" class="tab-panel">
+                <div class="review-card">
+                    <div class="review-header"><span class="review-author">Виктория Г.</span><span class="review-date">10.04.2026</span></div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">Отличный букет! Очень красивые и свежие цветы, спасибо.</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header"><span class="review-author">Никита Д.</span><span class="review-date">02.04.2026</span></div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">Очень нежное оформление.</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="review-author">Ольга С.</span>
+                        <span class="review-date">8 марта 2026</span>
+                    </div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">Большое спасибо за прекрасные цветы! Заказала на 8 марта, цветочки пришли свежие-свежие.  Это восторг! </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-overlay" id="cartOverlay"></div>
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2>Корзина</h2>
+                <button class="cart-close" id="closeCartBtn">✕</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="cart-empty">Корзина пуста</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">Итого: <span id="cartTotal">0</span> ₽</div>
+                <button class="checkout-btn" id="checkoutBtn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Bloomly. Все права защищены.</p>
+    </footer>
+
+    <script src="./Java хризантема.js"></script>
+</body>
+</html>
